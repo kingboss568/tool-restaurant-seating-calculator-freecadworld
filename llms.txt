@@ -1,0 +1,45 @@
+Restaurant Seating Calculator
+
+Restaurant Seating Calculator is a practical cad studio workspace for interior detailer teams who need a working tool, reference pages, exportable notes, and SEO-ready guidance in one static site.
+
+Key sections:
+- https://restaurant-seat.freecadworld.com/
+- https://restaurant-seat.freecadworld.com/tool/
+- https://restaurant-seat.freecadworld.com/workspace/
+- https://restaurant-seat.freecadworld.com/reports/
+- https://restaurant-seat.freecadworld.com/guides/
+- https://restaurant-seat.freecadworld.com/library/
+- https://restaurant-seat.freecadworld.com/templates/
+- https://restaurant-seat.freecadworld.com/compare/
+- https://restaurant-seat.freecadworld.com/checklists/
+- https://restaurant-seat.freecadworld.com/integrations/
+- https://restaurant-seat.freecadworld.com/settings/
+- https://restaurant-seat.freecadworld.com/plans/
+- https://restaurant-seat.freecadworld.com/faq/
+- https://restaurant-seat.freecadworld.com/privacy/
+- https://restaurant-seat.freecadworld.com/about/
+- https://restaurant-seat.freecadworld.com/guides/preflight-a-dwg-package-1/
+- https://restaurant-seat.freecadworld.com/guides/standardize-a-drawing-set-2/
+- https://restaurant-seat.freecadworld.com/guides/prepare-a-client-handoff-3/
+- https://restaurant-seat.freecadworld.com/guides/audit-a-template-4/
+- https://restaurant-seat.freecadworld.com/guides/compare-block-options-5/
+- https://restaurant-seat.freecadworld.com/guides/document-drawing-assumptions-6/
+- https://restaurant-seat.freecadworld.com/guides/preflight-a-dwg-package-7/
+- https://restaurant-seat.freecadworld.com/guides/standardize-a-drawing-set-8/
+- https://restaurant-seat.freecadworld.com/guides/prepare-a-client-handoff-9/
+- https://restaurant-seat.freecadworld.com/guides/audit-a-template-10/
+- https://restaurant-seat.freecadworld.com/guides/compare-block-options-11/
+- https://restaurant-seat.freecadworld.com/guides/document-drawing-assumptions-12/
+- https://restaurant-seat.freecadworld.com/guides/preflight-a-dwg-package-13/
+- https://restaurant-seat.freecadworld.com/guides/standardize-a-drawing-set-14/
+- https://restaurant-seat.freecadworld.com/guides/prepare-a-client-handoff-15/
+- https://restaurant-seat.freecadworld.com/guides/audit-a-template-16/
+- https://restaurant-seat.freecadworld.com/guides/compare-block-options-17/
+- https://restaurant-seat.freecadworld.com/guides/document-drawing-assumptions-18/
+- https://restaurant-seat.freecadworld.com/guides/preflight-a-dwg-package-19/
+- https://restaurant-seat.freecadworld.com/guides/standardize-a-drawing-set-20/
+- https://restaurant-seat.freecadworld.com/guides/prepare-a-client-handoff-21/
+- https://restaurant-seat.freecadworld.com/guides/audit-a-template-22/
+- https://restaurant-seat.freecadworld.com/guides/compare-block-options-23/
+- https://restaurant-seat.freecadworld.com/guides/document-drawing-assumptions-24/
+- https://restaurant-seat.freecadworld.com/guides/preflight-a-dwg-package-25/
